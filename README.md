@@ -3,7 +3,7 @@
 </p>
 
 ### Khaled Saleh
-AI Engineer in Amman, Jordan · 9XAI Fellow at Al Hussein Technical University (HTU) · Creator of [9XAIPal](https://9xaipal.kl1.site/)
+AI Engineer in Amman, Jordan · 9XAI Fellow at Al Hussein Technical University (HTU)
 
 [Portfolio](https://portfolio.kl1.site/) · [LinkedIn](https://www.linkedin.com/in/khaled-saleh-kl1/)
 
